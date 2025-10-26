@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Learning English</title>
+<link rel="icon" href="images/favicon.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/@popperjs/core@2"></script>
+<style>
+body {
+background-color: #e8fdf5;
+  font-family: "Segoe UI", sans-serif;
+}.accordion-item {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 128, 128, 0.1);
+  overflow: hidden;
+}.accordion-button {
+  background: linear-gradient(to right, #b2f4dc, #98e6c0);
+  color: #004d40;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 1rem 1.25rem;
+  border: none;
+  border-radius: 12px;
+  transition: all 0.3s ease-in-out;
+}.accordion-button:not(.collapsed) {
+  background: #98e6c0;
+  color: #004d40;
+  box-shadow: inset 0 -2px 8px rgba(0, 128, 128, 0.1);
+}.accordion-button:hover {
+  background-color: #a0f0cc;
+  transform: scale(1.01);
+}.accordion-body {
+  background-color: #f3fffb;
+  color: #2e594f;
+  font-size: 1rem;
+  line-height: 1.6;
+  padding: 20px;
+  animation: fadeIn 0.4s ease-in-out;
+  border-top: 1px solid #c8f0e0;
+}@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }}
+</style></head><body style="background:repeating-linear-gradient(#f0f0f0, #e2e2e2, #c9c9c9, #b5b5b5)">
+<nav class="navbar bg-body-tertiary fixed-top" style="background-color:#acffaa!important">
+  <div class="container-fluid">
+    <p class="navbar-brand" style="font-family:cursive; font-size:25px;">English for intermediate level</p>
+	<p class="navbar-brand" style="font-family:cursive; font-size:25px; margin-left:750px;"><a href="login.html" style="text-decoration:none; color:black;">Login</a></p>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span></button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel" style="background-color:#d5ffd1;">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel" style="font-family:monospace;">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html" style="font-family:monospace;">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="irregular_verbs.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <p style="font-family:monospace;">Sections</p></a>
+            <ul class="dropdown-menu">
+			  <li><a class="dropdown-item" href="grammar.html" style="font-family:monospace;">Grammar</a></li>
+              <li><a class="dropdown-item" href="irregular_verbs.html" style="font-family:monospace;">Irregular Verbs</a></li>
+              <li><a class="dropdown-item" href="vocabulary.html" style="font-family:monospace;">Vocabulary</a></li>
+			  <li><a class="dropdown-item" href="idioms.html" style="font-family:monospace;">Idioms</a></li></ul></li></ul>
+        <form class="d-flex mt-3" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" style="font-family:monospace;"/>
+          <button class="btn btn-outline-success" type="submit" style="font-family:monospace;">Search</button>
+			</form></div></div></div></nav>
+	<div style="background:repeating-linear-gradient(#eaffeb, #c5ffc8, #94ff9a); margin-top:100px; width:98%; height:auto; margin-left:1%; padding:27px 27px 27px 55px; border-radius:100px; font-family:monospace;"><h1 style="font-family:cursive; font-weight:bold; text-align:center;">&#128204;Learning English&#128204;</h1>Welcome!<img src="images/PicachuGif.gif" alt="Gif" style="float:right; margin-right:50px; border-radius:50%;"> On the Learning English website you will find all the notes and rules you need to learn and improve your English. Here you will find the following sections:
+<ul><li style="font-family:monospace;">Grammar</li>
+<li style="font-family:monospace;">Irregular Verbs</li>
+<li style="font-family:monospace;">Vocabulary</li>
+<li style="font-family:monospace;">Idioms</li></ul><p>In general, on our site you can learn grammatical tenses using interesting examples; irregular verbs, which are basic and necessary for learning grammatical tenses; vocabulary on various topics; Idioms that will be useful in communication, because foreigners often use them, so be aware of them. <p style="color:#ae0000;">&#10071;ATTENTION! The site is entirely written in English.<p>&#128161;Each page will have a button with an inspirational message. By clicking on it, you will receive a message displayed in the lower right corner of the screen. This button will be at the beginning of each page and the message will be different.</p>
+<button type="button" class="btn btn-success" id="liveToastBtn">Click to find out</button>
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="toast-header">
+      <strong class="me-auto">Message</strong>
+      <small>Now</small>
+      <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button></div>
+    <div class="toast-body">To get results, you need to start.</div></div></div>
+<script>
+  const toastTrigger = document.getElementById('liveToastBtn')
+  const toastLiveExample = document.getElementById('liveToast')
+  if (toastTrigger) {
+    toastTrigger.addEventListener('click', () => {
+      const toast = new bootstrap.Toast(toastLiveExample)
+      toast.show()
+})}
+</script></p></p></div>	
+<div style="background:repeating-linear-gradient(#eaffeb, #c5ffc8, #94ff9a); margin-top:35px; width:98%; height:auto; margin-left:1%; padding:27px 27px 27px 55px; border-radius:100px; font-family:monospace; text-align:justify;"><h4 style="text-align:center; font-family:cursive;">&#128209;More information about website&#128209;</h4>
+<div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">About Home Page</button></h2>
+    <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">The Home page contains information about each section, an explanation of why learning English is important and relevant today, a section with frequently asked questions and answers, and an email address for feedback.
+      </div></div></div>
+   <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">About Grammar Page</button></h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">This section contains all the rules and examples of all grammatical tenses, as well as infinitive forms (active and passive voice), and, of course, an explanation of why this section is important, what it is for, and where it is used. All rules and examples are presented in tables.
+</div></div></div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseTwo">About Irregular Verbs Page</button></h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">This section contains the most commonly used irregular verbs, their 3 forms and translations. It also describes what they are used for and where they are used. All rules and examples are presented in tables.
+      </div></div></div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseThree">About Vocabulary Page</button></h2>
+    <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">This section contains a small number of important words <strong>(nouns and adjectives)</strong> for levels B1, B2, C1 and C2. All vocabulary is presented in tables.
+      </div></div></div>  
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseTwo">About Idioms Page</button></h2>
+    <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">This page contains idioms for some popular topics. The idioms are collected in a table and sorted by the most popular topics.
+      </div></div></div></div>
+	  <br>For a more detailed explanation of the content of each section, please refer to the relevant pages.</div>
+<div style="background:repeating-linear-gradient(#eaffeb, #c5ffc8, #94ff9a); margin-top:35px; width:98%; height:auto; margin-left:1%; padding:27px 27px 27px 55px; border-radius:100px;"><h5 style="text-align:center; font-family:cursive;">&#10067;Q&A&#10067;</h3>
+<p style="font-family:cursive;">"Why choose us?"</p>
+<p style="font-family:monospace;">-Because we have collected everything you need to improve your English: grammar, vocabulary, idioms, etc.</p>
+<p style="font-family:cursive;">"At what level can I start learning?"</p>
+<p style="font-family:monospace;">-Our website is suitable for levels: intermediate (B1-B2) and advanced (C1-С2).<p>
+<p style="font-family:cursive;">"Do I need to install anything?"</p>
+<p style="font-family:monospace;">-No. All the material is available directly on the website - no apps or registration required.</p>
+<p style="font-family:cursive;">"Will there be more materials over time?"</p>
+<p style="font-family:monospace;">-Yes, we plan to gradually add new lessons, tests, and videos.</p>
+<br><div class="alert alert-secondary" role="alert" style="text-align:center; font-family:cursive;">Are you ready to learn English? Click on the Menu icon and choose a section!</div></div>
+<div style="background:repeating-linear-gradient(#eaffeb, #c5ffc8, #94ff9a); margin-top:35px; width:98%; height:auto; margin-left:1%; padding:27px 27px 27px 55px; border-radius:100px; font-family:monospace;"><p>&#128233;Do you have any questions? Send us an email: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=chabantania65@gmail.com&su=Тема&body=Повідомлення" target="_blank"> chabantania65@gmail.com</a></p></div>
+<footer class="footer text-center mt-5 p-3" style="background-color:#acffaa;">
+<p style="font-family:monospace;">© 2025 All rights reserved</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>

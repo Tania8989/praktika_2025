@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Learning English</title>
+<link rel="icon" href="images/favicon.png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://unpkg.com/@popperjs/core@2"></script>
+<style>
+body {
+  background: linear-gradient(135deg, #e2fff0 0%, #d2ffea 100%);
+}
+h2 {
+  color: #2e7d66;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+form {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 16px rgba(0, 128, 96, 0.2);
+  transition: transform 0.3s ease;
+}
+form:hover {
+  transform: scale(1.01);
+}
+input[type="text"], input[type="password"] {
+  border: 2px solid #b3e8d4;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+input[type="text"]:focus, input[type="password"]:focus {
+  border-color: #56c4a6;
+  box-shadow: 0 0 8px #a0f2d8;
+}
+button[type="submit"] {
+  background: linear-gradient(to right, #3f2b96, #89f7fe);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 14px rgba(63, 43, 150, 0.4);
+  transition: all 0.3s ease;
+}
+button[type="submit"]:hover {
+  background-color: #2d1a7f;
+  box-shadow: 0 0 15px #3f2b96, 0 0 30px #89f7fe;
+}
+.img-thumbnail {
+  box-shadow: -10px 10px 20px rgba(0,0,0,0.2);
+  transform: rotate(-2deg);
+  transition: transform 0.4s;
+}
+.img-thumbnail:hover {
+  transform: rotate(0deg) scale(1.03);
+}
+</style>
+</head>
+<body style="background:repeating-linear-gradient(#f0f0f0, #e2e2e2, #c9c9c9, #b5b5b5);">
+<nav class="navbar bg-body-tertiary fixed-top" style="background-color:#acffaa!important">
+<div class="container-fluid">
+<p class="navbar-brand" style="font-family:cursive; font-size:25px;">English for intermediate level</p>
+<p class="navbar-brand" style="font-family:cursive; font-size:25px; margin-left:750px;">
+<a href="login.html" style="text-decoration:none; color:black;">Login</a></p>
+<button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+<span class="navbar-toggler-icon"></span></button>
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel" style="background-color:#d5ffd1;">
+<div class="offcanvas-header">
+<h5 class="offcanvas-title" id="offcanvasNavbarLabel" style="font-family:monospace;">Menu</h5>
+<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+<div class="offcanvas-body">
+<ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+<li class="nav-item">
+<a class="nav-link active" aria-current="page" href="index1.html" style="font-family:monospace;">Home</a></li>
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="index3.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+<p style="font-family:monospace;">Sections</p></a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="grammar.html" style="font-family:monospace;">Grammar</a></li>
+<li><a class="dropdown-item" href="irregular_verbs.html" style="font-family:monospace;">Irregular Verbs</a></li>
+<li><a class="dropdown-item" href="vocabulary.html" style="font-family:monospace;">Vocabulary</a></li>
+<li><a class="dropdown-item" href="idioms.html" style="font-family:monospace;">Idioms</a></li>
+</ul></li></ul>
+<form class="d-flex mt-3" role="search">
+<input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" style="font-family:monospace;"/>
+<button class="btn btn-outline-success" type="submit" style="font-family:monospace;">Search</button>
+</form></div></div></div></nav>
+<div style="background:repeating-linear-gradient(#eaffeb, #c5ffc8, #94ff9a); margin-top:100px; width:98%; height:auto; margin-left:1%; padding:27px 27px 27px 55px; border-radius:100px; font-family:monospace; display: flex; justify-content: center; align-items: center;">
+<img src="images/RegistrationGif.gif" class="img-thumbnail" alt="Gif" style="border-radius:50%; float:left; height:auto; width:40%; margin-left:-50px; margin-right:100px;">
+<div style="text-align:center; width: 100%; max-width: 400px;">
+<h2 style="font-family:cursive; text-align:center;">&#128272;Login&#128272;</h2>
+<br><form style="background-color: rgba(255, 255, 255, 0.8); border-radius: 15px; padding: 30px; width: 100%; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); display: flex; flex-direction: column; gap: 20px;">
+<label for="name" style="font-family: cursive; font-size: 18px; color: #333; margin-bottom: 5px;">Name:</label>
+<input type="text" name="name" id="name" style="padding: 10px; border: 2px solid #ccc; border-radius: 8px; font-size: 16px; outline: none;">
+<label for="password" style="font-family: cursive; font-size: 18px; color: #333; margin-bottom: 5px;">Password:</label>
+<input type="password" name="password" id="password" style="padding: 10px; border: 2px solid #ccc; border-radius: 8px; font-size: 16px; outline: none; transition: border-color 0.3s;">
+<button type="submit" style="padding: 10px; background-color: #3f2b96; color: white; border: none; border-radius: 8px; cursor: pointer; font-size: 18px; transition: background-color 0.3s;">Submit</button>
+</form></div></div>
+<footer class="footer text-center mt-5 p-3" style="background-color:#acffaa;">
+<p style="font-family:monospace;">© 2025 All rights reserved</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>
